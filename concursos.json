@@ -632,30 +632,30 @@
       "obs": "# Portal Concursos on Instagram: \"🚨CONCURSO DO MINISTÉRIO DA FAZENDA! 🚨 O Ministério da Fazenda solicitou um novo edital com 2.171 vag…\"\n\n🚨CONCURSO DO MINISTÉRIO DA FAZENDA! 🚨\n\nO M [...]"
     },
     {
-      "id": "src:tavily:8753c80b3e",
+      "id": "src:tavily:443e1dd877",
       "orgao": "Busca web (Tavily)",
-      "cargo": "Concursos Fiscais 2026 e 2027: editais, vagas e salários - Prof. Bruno Bezerra",
+      "cargo": "Concursos fiscais e controle 2026: inscrições abertas e provas próximas | Guruja",
       "area": "fiscal",
       "banca": "a definir",
       "vagas": "verificar na fonte",
       "status": "detectado",
       "uf": "",
-      "data": "2026-12-15",
-      "fonte": "https://profbrunobezerra.com.br/concursos-fiscais",
-      "obs": "# Concursos Fiscais 2026 e 2027: previsões, editais e a situação de cada concurso\n## Concurso federal\n### Receita Federal (Auditor-Fiscal e Analista-Tributário)\nO cronograma do con [...]"
+      "data": "2026-12-16",
+      "fonte": "https://guruja.com.br/concursos-fiscais-e-controle-2026-inscricoes-abertas-e-provas-proximas-guruja",
+      "obs": "# Provas nas próximas semanas\nSEFAZ AL (20 de dezembro). O Cebraspe aplica 160 itens de certo ou errado na objetiva, em 4h30. São 40 vagas imediatas e 60 de cadastro de reserva par [...]"
     },
     {
-      "id": "src:tavily:a393ff7373",
+      "id": "src:tavily:d473a4a792",
       "orgao": "Busca web (Tavily)",
-      "cargo": "Auditor Fiscal: Concursos Fiscais 2026 (SEFAZ, ISS, Receita Federal) - o que vem?",
+      "cargo": "Concurso Sefaz TO: edital autorizado com 200 vagas para Auditor Fiscal - Caderno Mapeado",
       "area": "fiscal",
       "banca": "a definir",
       "vagas": "verificar na fonte",
       "status": "detectado",
       "uf": "",
-      "data": "2026-12-15",
-      "fonte": "https://www.youtube.com/watch?v=8IvpKsSmwGU",
-      "obs": "# Auditor Fiscal: Concursos Fiscais 2026 (SEFAZ, ISS, Receita Federal) - o que vem?\n## Prof. Bruno Bezerra\n### Transcript:\nQuando tiver restrição, eu aviso para vocês, tá certo? Sã [...]"
+      "data": "2026-12-16",
+      "fonte": "https://cadernomapeado.com.br/blog/concurso-sefaz-to-edital-autorizado-com-200-vagas-para-auditor-fiscal",
+      "obs": "O concurso Sefaz TO está entre as grandes oportunidades da área fiscal para 2026. Após mais de três décadas sem seleção para a carreira, o Governo do Tocantins autorizou a construç [...]"
     }
   ],
   "ultimaVerificacao": "2026-12-16",
@@ -720,9 +720,9 @@
         "erro": "HTTP Error 403: Forbidden"
       },
       "TecConcursos": {
-        "ok": true,
+        "ok": false,
         "hits": 0,
-        "erro": null
+        "erro": "HTTP Error 405: Not Allowed"
       },
       "Google": {
         "ok": false,
